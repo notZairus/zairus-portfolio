@@ -8,6 +8,9 @@ type Project = {
   livePreviewUrl?: string;
 };
 
+export const profilePictureUrl = `${import.meta.env.BASE_URL}zairus.jpg`;
+export const resumeUrl = `${import.meta.env.BASE_URL}Zairus Resume.pdf`;
+
 export const projects: Project[] = [
   {
     name: "ArcHone: Command-Line Based Code Analyzer",
@@ -32,7 +35,7 @@ export const projects: Project[] = [
       "MariaDB",
     ],
     screenshotPaths: Array.from({ length: 15 }).map((_, index) => {
-      return `/project_screenshots/archone/_${index + 1}.png`;
+      return `${import.meta.env.BASE_URL}project_screenshots/archone/_${index + 1}.png`;
     }),
     livePreviewUrl: "https://archone.dev",
   },
@@ -45,7 +48,7 @@ export const projects: Project[] = [
       "Grounded-Base: The chatbot will only get answer on the information that you provide.",
       "RAG: Utilizes Retrieval-Augmented Generation to keep the answer grounded to the given inforrmation and avoid hallucination.",
       "Embeddable: Make the chatbot you create appear in your website by pasting one single code snippet.",
-      "Customizable: You can customize your chatbot’s colors, name, description, and image to match your website.,"
+      "Customizable: You can customize your chatbot’s colors, name, description, and image to match your website.,",
     ],
     technologyUsed: [
       "React",
@@ -57,7 +60,7 @@ export const projects: Project[] = [
       "OpenAI",
     ],
     screenshotPaths: Array.from({ length: 10 }).map((_, index) => {
-      return `/project_screenshots/aide/_${index + 1}.png`;
+      return `${import.meta.env.BASE_URL}project_screenshots/aide/_${index + 1}.png`;
     }),
     livePreviewUrl: "https://se-102.vercel.app",
   },
@@ -84,7 +87,7 @@ export const projects: Project[] = [
       "Gemini API",
     ],
     screenshotPaths: Array.from({ length: 10 }).map((_, index) => {
-      return `/project_screenshots/monospace/_${index + 1}.png`;
+      return `${import.meta.env.BASE_URL}project_screenshots/monospace/_${index + 1}.png`;
     }),
     githubRepo: "https://github.com/notZairus/MonoSpace",
     livePreviewUrl: "https://monospace-alpha.vercel.app",
@@ -109,7 +112,7 @@ export const projects: Project[] = [
       "ReactBits",
     ],
     screenshotPaths: Array.from({ length: 7 }).map((_, index) => {
-      return `/project_screenshots/jienelle_portfolio/_${index + 1}.png`;
+      return `${import.meta.env.BASE_URL}project_screenshots/jienelle_portfolio/_${index + 1}.png`;
     }),
     githubRepo: "https://github.com/notZairus/e-portfolio",
     livePreviewUrl: "https://jienelle-portfolio.vercel.app",
@@ -139,7 +142,7 @@ export const projects: Project[] = [
       "Gmail SMTP",
     ],
     screenshotPaths: Array.from({ length: 10 }).map((_, index) => {
-      return `/project_screenshots/reqmatic/_${index + 1}.png`;
+      return `${import.meta.env.BASE_URL}project_screenshots/reqmatic/_${index + 1}.png`;
     }),
     githubRepo: "https://github.com/notZairus/brgyDocumentRequest",
   },
@@ -168,7 +171,7 @@ export const projects: Project[] = [
       "Google Sheets API",
     ],
     screenshotPaths: Array.from({ length: 5 }).map((_, index) => {
-      return `/project_screenshots/assistant/_${index + 1}.png`;
+      return `${import.meta.env.BASE_URL}project_screenshots/assistant/_${index + 1}.png`;
     }),
     livePreviewUrl: "https://zairus-assistant.vercel.app",
     githubRepo: "https://github.com/notZairus/assistant",
@@ -197,7 +200,7 @@ export const projects: Project[] = [
       "JavaScript",
     ],
     screenshotPaths: Array.from({ length: 4 }).map((_, index) => {
-      return `/project_screenshots/shuttr/_${index + 1}.png`;
+      return `${import.meta.env.BASE_URL}project_screenshots/shuttr/_${index + 1}.png`;
     }),
     livePreviewUrl: "https://shuttr-pi.vercel.app",
     githubRepo: "https://github.com/notZairus/shuttr",
@@ -226,7 +229,7 @@ export const projects: Project[] = [
       "Gemini API",
     ],
     screenshotPaths: Array.from({ length: 10 }).map((_, index) => {
-      return `/project_screenshots/content_hub/_${index + 1}.png`;
+      return `${import.meta.env.BASE_URL}project_screenshots/content_hub/_${index + 1}.png`;
     }),
   },
 
@@ -257,7 +260,7 @@ export const projects: Project[] = [
       "ShadCN",
     ],
     screenshotPaths: Array.from({ length: 8 }).map((_, index) => {
-      return `/project_screenshots/pomolog/_${index + 1}.png`;
+      return `${import.meta.env.BASE_URL}project_screenshots/pomolog/_${index + 1}.png`;
     }),
     githubRepo: "https://github.com/notZairus/PomoLog",
   },
@@ -297,7 +300,7 @@ export const projects: Project[] = [
       "Gmail SMTP",
     ],
     screenshotPaths: Array.from({ length: 8 }).map((_, index) => {
-      return `/project_screenshots/quizzital/_${index + 1}.png`;
+      return `${import.meta.env.BASE_URL}project_screenshots/quizzital/_${index + 1}.png`;
     }),
     livePreviewUrl: "https://quizzital.vercel.app",
     githubRepo: "https://github.com/notZairus/Quizzital_V2",
@@ -320,7 +323,7 @@ export const projects: Project[] = [
     ],
     technologyUsed: ["Html", "PHP", "CSS", "Javascript", "MySQL", "Gmail SMTP"],
     screenshotPaths: Array.from({ length: 8 }).map((_, index) => {
-      return `/project_screenshots/aic_pos/_${index + 1}.png`;
+      return `${import.meta.env.BASE_URL}project_screenshots/aic_pos/_${index + 1}.png`;
     }),
     githubRepo: "sad",
   },

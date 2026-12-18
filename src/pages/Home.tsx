@@ -2,11 +2,12 @@ import ParticleBackground from "@/components/ParticleBackground";
 import { Button } from "@/components/ui/button";
 import { motion } from "motion/react";
 import { ReactTyped } from "react-typed";
+import { profilePictureUrl, resumeUrl } from "@/datas";
 
 export default function Home() {
   function downloadCV() {
     const anchor = document.createElement("a");
-    anchor.href = "/Zairus%20Resume.pdf";
+    anchor.href = resumeUrl;
     anchor.click();
   }
 
@@ -21,7 +22,7 @@ export default function Home() {
           animate={{ scale: 1 }}
           transition={{ duration: 2, type: "spring" }}
         >
-          <img src="/zairus.jpg" alt="" />
+          <img src={profilePictureUrl} alt="" />
         </motion.div>
         <motion.div
           className="flex flex-col items-center w-full"
@@ -29,7 +30,9 @@ export default function Home() {
           animate={{ opacity: 1 }}
           transition={{ duration: 2, type: "spring" }}
         >
-          <p className="mt-8 text-[1.4rem] font-semibold text-center">Hello, I'm Zairus Bermillo</p>
+          <p className="mt-8 text-[1.4rem] font-semibold text-center">
+            Hello, I'm Zairus Bermillo
+          </p>
           <h1 className="md:h-min h-[96px] text-5xl lg:text-6xl mt-4 font-black text-center">
             <ReactTyped
               typeSpeed={80}
